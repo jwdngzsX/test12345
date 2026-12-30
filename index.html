@@ -1,1 +1,173 @@
-
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家伟说电脑 - 网站维护中</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif;
+            background: #f5f7fc;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+ 
+        /* 柔和背景装饰 */
+        body::before {
+            content: "";
+            position: fixed;
+            top: -120px;
+            right: -100px;
+            width: 350px;
+            height: 350px;
+            background: rgba(99, 102, 241, 0.08);
+            border-radius: 50%;
+            z-index: 0;
+        }
+ 
+        body::after {
+            content: "";
+            position: fixed;
+            bottom: -80px;
+            left: -80px;
+            width: 280px;
+            height: 280px;
+            background: rgba(14, 165, 233, 0.06);
+            border-radius: 50%;
+            z-index: 0;
+        }
+ 
+        .maintenance-card {
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06), 0 6px 18px rgba(0, 0, 0, 0.04);
+            max-width: 560px;
+            width: 100%;
+            padding: 50px 40px 45px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            transition: transform 0.3s ease;
+        }
+ 
+        .maintenance-card:hover {
+            transform: translateY(-5px);
+        }
+ 
+        .maintenance-icon {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+ 
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+ 
+        .maintenance-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+ 
+        .maintenance-description {
+            font-size: 1rem;
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+ 
+        .btn-main {
+            display: inline-block;
+            background: #2563eb;
+            color: #ffffff;
+            padding: 14px 32px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+            letter-spacing: 0.3px;
+        }
+ 
+        .btn-main:hover {
+            background: #1d4ed8;
+            box-shadow: 0 12px 24px rgba(37, 99, 235, 0.3);
+            transform: translateY(-2px);
+        }
+ 
+        .maintenance-footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #f1f5f9;
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+ 
+        .maintenance-footer a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+ 
+        .maintenance-footer a:hover {
+            text-decoration: underline;
+        }
+ 
+        @media (max-width: 600px) {
+            .maintenance-card {
+                padding: 35px 20px 30px;
+                border-radius: 24px;
+            }
+            .maintenance-icon {
+                font-size: 4rem;
+            }
+            .maintenance-title {
+                font-size: 1.6rem;
+            }
+            .maintenance-description {
+                font-size: 0.9rem;
+            }
+            .btn-main {
+                padding: 12px 24px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="maintenance-card">
+        <div class="maintenance-icon">🛠️</div>
+        <h1 class="maintenance-title">网站正在维护中</h1>
+        <p class="maintenance-description">
+            我们正在进行系统升级与维护，<br>
+            恢复时间请访问家伟说电脑官方网站。<br>
+            给您带来的不便敬请谅解。
+        </p>
+        <a href="https://jwdngzs.mysxl.cn/"  target="_blank" class="btn-main">
+            访问家伟说电脑官网 →
+        </a>
+        <div class="maintenance-footer">
+            Copyright © 2026-2027 家伟说电脑 版权所有<br>
+            Powered by © 家伟说电脑-Ai 😁耶～GitHub.com 
+        </div>
+    </div>
+ 
+</body>
+</html>
